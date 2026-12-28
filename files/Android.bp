@@ -51,10 +51,16 @@ cc_library {
         "source/mjpeg_validate.cc",
     ],
 
+    arch: {
+        arm: {
+            instruction_set: "arm",
+        },
+    },
+
     cflags: [
+        "-O3",
         "-Wall",
         "-Wno-unused-parameter",
-        "-fexceptions",
         "-DHAVE_JPEG",
     ],
 
